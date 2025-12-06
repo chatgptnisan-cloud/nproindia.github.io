@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>NPRO INDIA – Weighing Scales, Poultry Automation & Farm Solutions</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="NPRO INDIA – Weighing scales, poultry automation and farm solutions. Official links, catalogue, contact and social media."
+  />
+  <style>
+    :root {
+      --mango: #ffb000;
+      --mango-dark: #e29700;
+      --text-main: #222222;
+      --text-muted: #666666;
+      --border: #e3e3e3;
+      --bg: #ffffff;
+      --bg-soft: #fafafa;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-pill: 999px;
+      --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 24px 16px 40px;
+    }
+
+    header {
+      background: var(--bg-soft);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-soft);
+      border: 1px solid var(--border);
+      padding: 20px 20px 18px;
+      margin-bottom: 22px;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo-wrap {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    /* 👇 THIS is where your logo is used */
+    .logo-wrap img {
+      display: block;
+      max-width: 100%;
+      max-height: 100%;
+    }
+
+    .brand-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #000;
+    }
+
+    .brand-tagline {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .badge {
+      font-size: 0.72rem;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--mango);
+      color: #000;
+      background: rgba(255, 176, 0, 0.12);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .hero-title {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .hero-subtitle {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      max-width: 580px;
+    }
+
+    .hero-cta {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 16px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-radius: var(--radius-pill);
+      border: none;
+      cursor: pointer;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--mango);
+      color: #000;
+      box-shadow: 0 8px 20px rgba(255, 176, 0, 0.4);
+    }
+    .btn-primary:hover {
+      background: var(--mango-dark);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 26px rgba(255, 176, 0, 0.55);
+    }
+
+    .btn-ghost {
+      background: #ffffff;
+      color: #000;
+      border: 1px solid var(--border);
+    }
+    .btn-ghost:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+      border-color: var(--mango);
+    }
+
+    main { display: flex; flex-direction: column; gap: 18px; }
+
+    .card {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 18px 18px 15px;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid var(--border);
+    }
+
+    .card h2 { font-size: 1.02rem; margin-bottom: 4px; }
+    .card p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 8px; }
+
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .social-btn {
+      background: var(--bg-soft);
+      border-radius: var(--radius-md);
+      padding: 9px 11px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.9rem;
+      border: 1px solid var(--border);
+      transition: background 0.12s ease, transform 0.12s ease,
+        box-shadow 0.12s ease, border-color 0.12s ease;
+    }
+
+    .social-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .icon-circle {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+
+    .icon-youtube { background: #ff0000; }
+    .icon-instagram {
+      background: radial-gradient(circle at 30% 30%, #fdf497 0, #fd5949 45%, #d6249f 70%, #285aeb 100%);
+    }
+    .icon-facebook { background: #1877f2; }
+    .icon-linkedin { background: #0a66c2; }
+    .icon-google { background: #34a853; }
+
+    .social-label { font-weight: 600; }
+    .social-meta { font-size: 0.76rem; color: var(--text-muted); }
+
+    .social-btn:hover {
+      background: #ffffff;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+      border-color: var(--mango);
+    }
+
+    .pill {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 0.75rem;
+      padding: 3px 9px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 176, 0, 0.12);
+      color: #000;
+      border: 1px solid rgba(255, 176, 0, 0.7);
+    }
+
+    ul {
+      padding-left: 18px;
+      font-size: 0.9rem;
+      color: var(--text-main);
+    }
+
+    ul li { margin-bottom: 4px; }
+
+    .columns {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .feature {
+      padding: 9px 10px 7px;
+      border-radius: var(--radius-md);
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      font-size: 0.88rem;
+    }
+
+    .feature-title { font-weight: 600; margin-bottom: 4px; }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: 14px;
+      margin-top: 10px;
+    }
+
+    .contact-item { font-size: 0.9rem; margin-bottom: 4px; }
+    .contact-label { font-weight: 600; margin-right: 4px; }
+
+    .muted { color: var(--text-muted); font-size: 0.82rem; }
+
+    footer {
+      margin-top: 18px;
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 720px) {
+      .brand-row {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .hero-cta {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .btn { width: 100%; justify-content: center; }
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- HEADER / HERO -->
+    <header>
+      <div class="brand-row">
+        <div class="brand-left">
+          <div class="logo-wrap">
+            <!-- Save your round logo as npro-logo.png in same folder -->
+            <img src="npro-logo.png" alt="NPRO India Logo" />
+          </div>
+          <div>
+            <div class="brand-title">NPRO INDIA</div>
+            <div class="brand-tagline">
+              Weighing Scales • Poultry Automation • Farm & Industrial Solutions
+            </div>
+          </div>
+        </div>
+        <div class="badge">Official Landing Page</div>
+      </div>
+
+      <div class="hero">
+        <div class="hero-title">Welcome to NPRO INDIA</div>
+        <div class="hero-subtitle">
+          Precision weighing, smart poultry automation and practical farm
+          solutions – with support you can trust across India.
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://www.youtube.com/@nproteam" target="_blank">
+            🎥 Watch YouTube Channel
+          </a>
+          <a class="btn btn-ghost" href="https://g.page/r/CWLwE3BnOd-UEBM/review" target="_blank">
+            ⭐ Rate Us on Google
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- SOCIAL / IMPORTANT LINKS -->
+      <section class="card">
+        <h2>Quick Access – Official Links</h2>
+        <p>Select a platform to explore NPRO INDIA content, updates and reviews.</p>
+
+        <div class="social-grid">
+          <a class="social-btn" href="https://www.youtube.com/@nproteam" target="_blank">
+            <div class="social-left">
+              <div class="icon-circle icon-youtube">YT</div>
+              <div>
+                <div class="social-label">YouTube Channel</div>
+                <div class="social-meta">@nproteam</div>
+              </div>
+            </div>
+          </a>
+
+          <a class="social-btn" href="https://www.instagram.com/nproteam/" target="_blank">
+            <div class="social-left">
+              <div class="icon-circle icon-instagram">IG</div>
+              <div>
+                <div class="social-label">Instagram</div>
+                <div class="social-meta">@nproteam</div>
+              </div>
+            </div>
+          </a>
+
+          <a class="social-btn" href="https://www.facebook.com/profile.php?id=61584870741145&sk=about" target="_blank">
+            <div class="social-left">
+              <div class="icon-circle icon-facebook">f</div>
+              <div>
+                <div class="social-label">Facebook Page</div>
+                <div class="social-meta">Updates & photos</div>
+              </div>
+            </div>
+          </a>
+
+          <a class="social-btn" href="https://www.linkedin.com/in/npro-india-npro-india-6b037b399/" target="_blank">
+            <div class="social-left">
+              <div class="icon-circle icon-linkedin">in</div>
+              <div>
+                <div class="social-label">LinkedIn</div>
+                <div class="social-meta">Company profile</div>
+              </div>
+            </div>
+          </a>
+
+          <a class="social-btn" href="https://g.page/r/CWLwE3BnOd-UEBM/review" target="_blank">
+            <div class="social-left">
+              <div class="icon-circle icon-google">★</div>
+              <div>
+                <div class="social-label">Google Reviews</div>
+                <div class="social-meta">Share your experience</div>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <span class="pill">All official NPRO INDIA profiles in one place</span>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="card">
+        <h2>About NPRO INDIA</h2>
+        <p>
+          NPRO INDIA is a growing brand in weighing technology, poultry farm
+          automation and livestock support solutions. We help farmers, traders,
+          warehouses and industries get accurate measurements, smarter control
+          and dependable service.
+        </p>
+        <ul>
+          <li>Digital table-top and platform weighing scales</li>
+          <li>Poultry farm automation support and basic controllers</li>
+          <li>Industrial and commercial weighing solutions</li>
+          <li>On-site assistance, training and long-term service focus</li>
+        </ul>
+      </section>
+
+      <!-- SOLUTIONS -->
+      <section class="card">
+        <h2>What We Offer</h2>
+        <p>A practical product range focused on reliability, performance and ease
+          of use for Indian farms and businesses.</p>
+
+        <div class="columns">
+          <div class="feature">
+            <div class="feature-title">Weighing Scales</div>
+            <div>Digital table-top scales, platform and bench scales, farm and
+              livestock weighing, and trade applications.</div>
+          </div>
+
+          <div class="feature">
+            <div class="feature-title">Poultry & Farm Automation</div>
+            <div>Basic automation support, controllers, sensors and monitoring
+              options for small to medium poultry farms.</div>
+          </div>
+
+          <div class="feature">
+            <div class="feature-title">Industrial & Commercial Use</div>
+            <div>Solutions for warehouses, packing units and processing setups,
+              designed for daily rough use.</div>
+          </div>
+
+          <div class="feature">
+            <div class="feature-title">Service & Support</div>
+            <div>Installation guidance, basic training, calibration and ongoing
+              support via phone and messaging.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CATALOGUE -->
+      <section class="card">
+        <h2>Product Catalogue</h2>
+        <p>
+          Browse our NISAN / NPRO weighing scales, poultry automation and farm
+          support solutions in a single PDF catalogue.
+        </p>
+        <a class="btn btn-primary" href="NISAN-SCALES-CATALOUGE-NEW.pdf" target="_blank">
+          📘 Open Product Catalogue (PDF)
+        </a>
+        <div class="muted" style="margin-top: 6px;">
+          Make sure the file <strong>NISAN-SCALES-CATALOUGE-NEW.pdf</strong> is
+          in the same folder as this HTML file on your hosting.
+        </div>
+      </section>
+
+      <!-- WHY CHOOSE US -->
+      <section class="card">
+        <h2>Why Customers Choose NPRO INDIA</h2>
+        <ul>
+          <li>High-accuracy weighing with consistent performance</li>
+          <li>Machines built for Indian farm, market and industry conditions</li>
+          <li>Simple, honest guidance based on your real requirement</li>
+          <li>Support via phone and WhatsApp for quick issue resolution</li>
+          <li>Growing trust among farmers, traders and small industries</li>
+        </ul>
+        <p class="muted" style="margin-top: 8px;">
+          “Our aim is not just to sell a machine, but to support your work for
+          the long term.”
+        </p>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="card">
+        <h2>Contact & Support</h2>
+        <p>Reach out for product enquiries, pricing, basic guidance or service
+          support.</p>
+
+        <div class="contact-grid">
+          <div>
+            <div class="contact-item">
+              <span class="contact-label">📞 Phone / WhatsApp:</span>
+              <span>+91 9822195935</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">✉ Email:</span>
+              <a href="mailto:punenisan@yahoo.com">punenisan@yahoo.com</a>
+            </div>
+          </div>
+
+          <div>
+            <a
+              class="btn btn-primary"
+              style="width: 100%; justify-content: center;"
+              href="https://wa.me/919822195935"
+              target="_blank"
+            >
+              💬 Chat on WhatsApp
+            </a>
+            <div class="muted" style="margin-top: 6px;">
+              Use WhatsApp for quick questions about products, pricing and
+              service support.
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © 2025 NPRO INDIA. All Rights Reserved.<br />
+      Weighing Scales • Poultry Automation • Farm & Industrial Solutions.
+    </footer>
+  </div>
+</body>
+</html>
